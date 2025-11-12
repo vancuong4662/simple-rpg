@@ -1,0 +1,74 @@
+:root {
+    --color-primary: #C0C78C;
+    --color-secondary: #A6B37D;
+    --color-light: #FEFAE0;
+    --color-accent: #B99470;
+
+    --color-text: #333;
+    --color-heading: #2c3e50;
+    --color-muted: #7f8c8d;
+    --color-link: #3498db;
+    --color-border: rgba(0, 0, 0, 0.1);
+    --color-card-bg: white;
+    --color-shadow: rgba(0, 0, 0, 0.05);
+    --color-stats-bg: var(--color-accent);
+    
+    /* Action Button Colors */
+    --btn-view-bg: #4CAF50;
+    --btn-view-hover: #45a049;
+    --btn-edit-bg: #FF9800;
+    --btn-edit-hover: #e68900;
+    --btn-manage-bg: #2196F3;
+    --btn-manage-hover: #1976D2;
+    --btn-delete-bg: #f44336;
+    --btn-delete-hover: #d32f2f;
+    
+    /* Blog specific colors */
+    --blog-primary: #0d6efd;
+    --blog-primary-dark: #0b5ed7;
+    --blog-text-primary: #495057;
+    --blog-text-secondary: #6c757d;
+    --blog-text-light: #212529;
+    --blog-bg-light: #f8f9fa;
+    --blog-bg-white: #ffffff;
+    --blog-border-light: #dee2e6;
+    --blog-widget-bg: linear-gradient(135deg, #0d6efd, #0b5ed7);
+}
+
+/* Dark Theme Variables */
+.dark-theme {
+    --color-primary: #2c3e50;
+    --color-secondary: #34495e;
+    --color-light: #1a1a1a;
+    --color-accent: #f39c12;
+
+    --color-text: #e0e0e0;
+    --color-heading: #ffffff;
+    --color-muted: #b0b0b0;
+    --color-link: #5dade2;
+    --color-border: rgba(255, 255, 255, 0.1);
+    --color-card-bg: #2d2d2d;
+    --color-shadow: rgba(0, 0, 0, 0.3);
+    --color-stats-bg: #f39c12;
+    
+    /* Action Button Colors - Dark Theme */
+    --btn-view-bg: #388E3C;
+    --btn-view-hover: #2E7D32;
+    --btn-edit-bg: #F57C00;
+    --btn-edit-hover: #E65100;
+    --btn-manage-bg: #1976D2;
+    --btn-manage-hover: #1565C0;
+    --btn-delete-bg: #D32F2F;
+    --btn-delete-hover: #C62828;
+    
+    /* Blog specific colors */
+    --blog-primary: #5dade2;
+    --blog-primary-dark: #3498db;
+    --blog-text-primary: #e0e0e0;
+    --blog-text-secondary: #b0b0b0;
+    --blog-text-light: #ffffff;
+    --blog-bg-light: #2d2d2d;
+    --blog-bg-white: #1a1a1a;
+    --blog-border-light: rgba(255, 255, 255, 0.1);
+    --blog-widget-bg: linear-gradient(135deg, #5dade2, #3498db);
+}
